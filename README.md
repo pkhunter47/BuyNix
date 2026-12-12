@@ -1,75 +1,39 @@
-# 🛒 BuyNix - Supermarket Management System
+# BuyNix — Supermarket Management System
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Language-C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Framework-Windows%20Forms-512BD4?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Database-SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/IDE-Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Academic%20Project-success?style=for-the-badge" />
-</p>
+BuyNix is a Windows desktop application built with C# and Windows Forms. It connects to SQL Server for the application's account and product workflows.
 
-<p align="center">
-  A desktop-based supermarket management system built with <strong>C#</strong>, <strong>Windows Forms</strong>, and <strong>SQL Server</strong>.
-</p>
+## Included modules
 
----
+- Admin sign-in and administration screens
+- Seller registration, sign-in, and item management screens
+- User registration, sign-in, and product browsing screens
+- Food, fashion, and gadget catalog screens
+- SQL Server access through `Microsoft.Data.SqlClient`
 
-## 📌 Overview
+## Technology
 
-**BuyNix** is a desktop application designed to manage supermarket operations efficiently. It provides role-based access for **Admins**, **Sellers**, and **Customers**, allowing users to manage inventory, browse products, and maintain records through a simple graphical interface.
+- C#
+- .NET 8 for Windows
+- Windows Forms
+- Microsoft SQL Server
+- Microsoft.Data.SqlClient 5.2.2
 
-This project demonstrates practical implementation of:
+## Run locally
 
-- Windows Forms application development
-- SQL Server database integration
-- User authentication and registration
-- Product management with CRUD operations
-- Role-based navigation and access
+1. Use Windows with Visual Studio 2022 and the .NET 8 SDK installed.
+2. Open `SuperMArketManagementSystem(BuyNix).sln`.
+3. Restore the NuGet packages.
+4. Configure the SQL Server connection strings in the form code for your own SQL Server instance, then create the databases and tables expected by the application.
+5. Build and run the Windows Forms project.
 
----
+The included `SQLQuery2.sql` is a query sample; it is not a complete database schema or setup script.
 
-## ✨ Features
+## Repository contents
 
-### 🔐 Authentication System
-- User registration
-- User login
-- Seller login
-- Admin access
-- Duplicate username checking
-- Password confirmation validation
+The solution, C# form code, generated Windows Forms designers and resources, SQL query, screenshots archive, and original project archive are included.
 
-### 📦 Inventory Management
-- Add products
-- Update products
-- Delete products
-- Search products by ID
-- View products in `DataGridView`
+## Setup and security note
 
-### 🛍️ Product Categories
-- Foods
-- Gadgets
-- Fashion
-
-### 👥 Role-Based Access
-- **Admin**: Manage system and products
-- **Seller**: Add and manage items
-- **Customer**: Browse and view products
-
-### 🗄️ Database Support
-- SQL Server integration
-- ADO.NET connectivity
-- Parameterized SQL queries
-- Structured product and user data management
+This is a student project snapshot. The source contains hard-coded SQL Server connection settings, and some SQL queries are assembled from text-box input. Update the database configuration and use parameterized queries before connecting real user data or deploying it.
 
 ---
-
-## 🧰 Technology Stack
-
-| Technology | Description |
-|------------|-------------|
-| **C#** | Core programming language |
-| **Windows Forms** | Desktop UI framework |
-| **SQL Server** | Database management |
-| **ADO.NET** | Database connectivity |
-| **Visual Studio** | Development environment |
-
